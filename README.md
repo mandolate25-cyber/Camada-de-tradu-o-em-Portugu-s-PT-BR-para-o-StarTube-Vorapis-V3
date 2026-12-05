@@ -11,7 +11,7 @@ Camada de tradução não oficial em **Português do Brasil (PT-BR)** feita para
 Para que esta tradução funcione, você precisa ter o ambiente clássico já instalado no seu navegador:
 
 1. **Gerenciador de Userscripts:** [Tampermonkey](https://tampermonkey.net) ou [Violentmonkey](https://github.io)
-2. **Vorapis V3:** [Site Oficial do Vorapis](https://pages.dev)
+2. **Vorapis V3:** [Site Oficial do Vorapis](https://vorapis.pages.dev/#/home/download)
 3. **StarTube:** [Repositório Oficial no GitHub](https://github.com/lightbeam24/StarTube)
 
 ---
