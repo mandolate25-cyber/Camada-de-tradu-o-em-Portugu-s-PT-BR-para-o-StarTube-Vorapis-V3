@@ -12,7 +12,7 @@ Para que esta tradução funcione, você precisa ter o ambiente clássico já in
 
 1. **Gerenciador de Userscripts:** [Tampermonkey](https://tampermonkey.net) ou [Violentmonkey](https://github.io)
 2. **Vorapis V3:** [Site Oficial do Vorapis](https://pages.dev)
-3. **StarTube:** [Repositório Oficial no GitHub](https://github.com)
+3. **StarTube:** [Repositório Oficial no GitHub](https://github.com/lightbeam24/StarTube)
 
 ---
 
