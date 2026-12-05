@@ -1,0 +1,1 @@
+# Camada-de-tradu-o-em-Portugu-s-PT-BR-para-o-StarTube-Vorapis-V3
